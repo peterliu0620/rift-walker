@@ -1,0 +1,40 @@
+# 依赖
+
+node_modules/
+
+# 构建产物
+
+dist/
+
+# 本地工具与测试产物
+
+.qoder-test/
+.superpowers/
+vibe_images/
+*.log
+
+# 编辑器与系统文件
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 本地环境变量
+
+.env
+.env.*
+
+# 内部资料与参赛材料（不进入公开仓库）
+
+docs/
+内容设计/
+投稿素材/
+分段粘贴正文/
+分段粘贴正文-Markdown/
+参赛投稿.md
+参赛正文-团队优化版.md
+天池参赛正文-严格Markdown版.md
+天池发帖-完整填写指南.md
+元气骑士风格游戏_工作计划.md
+.苔境远征.qoder.site
